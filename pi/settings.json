@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.12.0",
   "theme": "ansi-dark",
   "defaultProvider": "github-copilot",
   "defaultModel": "gpt-6-luna",
@@ -37,7 +37,7 @@
     "+extensions/styled-outputs/index.ts"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.11.1",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0"
   }
 }
